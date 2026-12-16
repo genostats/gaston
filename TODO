@@ -1,3 +1,8 @@
+* probleme qd gaston est chargé avant BiocGenerics (dépendance de snpstats) :
+  le cbind de 2 bed matrix ne fonctionne plus, sauf à mettre gaston::cbind
+  est-ce que c'est un problème de déclaration de mon côté ou c'est BiocGenerics
+  qui attrape tout avec une methode ANY?
+
 * dans l'extraction avec des logical : virer les NA (mettre à FALSE + warning)
 
 * dans les algos AIREML vérifier qu'on n'a pas des NaN, et revenir un 
