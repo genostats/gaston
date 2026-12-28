@@ -11,6 +11,7 @@ Authors@R: c( person("Hervé", "Perdry", role = c("cre", "aut", "cph"), email = 
               person("Lutz", "Kettner", role = "cph", comment = "C++ gzstream class" ) )
 Description: Manipulation of genetic data (SNPs). Computation of GRM and dominance matrix, LD, heritability with efficient algorithms for linear mixed model (AIREML). Dandine et al <doi:10.1159/000488519>.
 License: GPL-3
+SystemRequirements: zlib
 LinkingTo: Rcpp, RcppParallel, RcppEigen
 Suggests: knitr, RcppEigen
 Depends: Rcpp, RcppParallel, methods
